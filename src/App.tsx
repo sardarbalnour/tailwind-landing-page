@@ -5,6 +5,7 @@ import Courses from "./components/Courses";
 import Stats from "./components/Stats";
 import Testimonials from "./components/Testimonials";
 import Pricing from "./components/Pricing";
+import CTA from "./components/CTA";
 
 function App() {
   return (
@@ -26,6 +27,8 @@ function App() {
         <Testimonials />
         {/* Pricing */}
         <Pricing />
+        {/* CTA */}
+        <CTA />
       </main>
     </div>
   );
